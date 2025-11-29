@@ -1,0 +1,227 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    background-color: #10110a;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 100px;
+    z-index: 99;
+}
+
+.logo>img {
+    width: 185px;
+}
+
+.navlinks>ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    height: 90px;
+}
+
+.navlinks>ul>li {
+    list-style: none;
+}
+
+.navlinks>ul>li>a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.navlinks>ul>li>a:hover {
+    background-color: rgb(32, 32, 32);
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 12px rgba(89, 1, 1, 0.3);
+    color: rgb(233, 110, 110);
+}
+
+
+.header {
+
+    background-color: rgb(83, 128, 103);
+    /* border: 3px solid rgb(19, 11, 11); */
+    gap: 20px;
+    padding: 140px 100px 40px 100px;
+    display: flex;
+}
+
+.hd-pera1 {
+    color: rgb(218, 211, 235);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.hd-pera2 {
+    margin: 10px 0;
+    text-align: justify;
+}
+
+.hd-section {
+    width: 50%;
+}
+
+.hd-img {
+    width: 50%;
+    position: relative;
+    animation-name: car1;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes car1 {
+
+    0% {
+        right: 0px;
+    }
+
+    100% {
+        right: 30px;
+    }
+}
+
+.hd-img>img {
+    width: 100%;
+}.hd-img>img:hover{
+    transition: all 3s ease-in-out;
+}
+
+.btn {
+    margin-top: 18px;
+    gap: 20px;
+    display: flex;
+}
+
+.primary-btn {
+    background-color: rgb(148, 28, 28);
+    padding: 12px 12px;
+    border: none;
+    color: white;
+    border-radius: 6px;
+}
+
+.primary-btn:hover {
+    background-color: black;
+    box-shadow: 0 2px 12px;
+    cursor: col-resize;
+}
+
+.secondary-btn {
+    background-color: rgb(172, 23, 23);
+    padding: 12px 12px;
+    border: none;
+    color: white;
+    border-radius: 6px;
+}
+
+/* card-section */
+.card-section {
+    background-color: rgb(83, 128, 103);
+    padding: 40px 100px;
+}
+
+.card-content {
+    text-align: center;
+}
+
+.card-parent {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid rgb(49, 45, 45);
+    padding: 12px;
+    box-shadow: 2px 2px 12px 2px rgb(0, 0, 0, 0.6);
+}
+
+.card>.pera {
+    padding: 20px;
+}
+
+.card>img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+}
+
+/* contact-section */
+
+.contact-detail {
+     background-color: rgb(83, 128, 103);
+    text-align: center;
+}
+
+.contact-parent {
+     background-color: rgb(83, 128, 103);
+    padding: 0 100px;
+    display: flex;
+    gap: 40px;
+}
+
+.contact-info {
+    background-color: rgb(91, 91, 235);
+    border-radius: 5px;
+    padding: 30px;
+    flex-grow: 1;
+}
+
+.contact-form {
+    flex-grow: 1;
+    background-color: rgb(139, 128, 128);
+    padding: 30px;
+    border-radius: 12px;
+
+}
+
+.contact-form>form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.contact-form>form>input {
+    padding: 12px;
+    border: none;
+}
+
+.contact-form>form>input:focus {
+    outline: 2px solid rgb(202, 170, 109);
+}
+
+.contact-data {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-data>i {
+    font-size: 16px;
+    color: white;
+}
+
+.footer{
+ background-color: rgb(39, 156, 92);
+padding: 20px 100px;
+display: flex;
+justify-content: space-between;
+}
+.text{
+display: flex;
+align-items: center;
+color: white;
+}
+/* .logo{
+align-items: center;
+
+} */
